@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Shaddai Electrical &amp; Plumbing Solutions | Electrician - Open 24 Hours</title>
+  <meta name="description" content="El Shaddai Electrical and Plumbing Solutions. Socket and switch installation, repairs, light and outdoor lighting, and fixture installation. Open 24 hours. Call or WhatsApp 074 071 3536.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    body { background-color: #f8fafc; color: #0f172a; line-height: 1.6; }
+    a { text-decoration: none; }
+
+    .top-strip { background-color: #0d9488; color: #ffffff; text-align: center; padding: 8px 16px; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.4px; }
+
+    header { background-color: #0f172a; color: #ffffff; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #1e293b; }
+    .logo { font-size: 1.12rem; font-weight: 900; letter-spacing: 0.4px; }
+    .logo span { color: #2dd4bf; }
+    .nav-btn { background-color: #22c55e; color: #ffffff; padding: 9px 15px; border-radius: 6px; font-size: 0.86rem; font-weight: 700; }
+
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 76px 20px; text-align: center; }
+    .badge { display: inline-block; background-color: rgba(45,212,191,0.16); border: 1px solid #2dd4bf; color: #99f6e4; padding: 5px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.15rem; line-height: 1.18; font-weight: 900; max-width: 740px; margin: 0 auto 16px auto; }
+    .hero p { font-size: 1.05rem; color: #cbd5e1; max-width: 620px; margin: 0 auto 30px auto; }
+    .hero-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .cta-button { display: inline-block; background-color: #22c55e; color: #ffffff; padding: 15px 28px; border-radius: 8px; font-size: 1rem; font-weight: 700; box-shadow: 0 4px 14px rgba(34,197,94,0.35); }
+    .secondary-button { display: inline-block; background-color: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 15px 24px; border-radius: 8px; font-size: 1rem; font-weight: 700; }
+
+    .trust-strip { background-color: #1e293b; color: #e2e8f0; padding: 14px 20px; text-align: center; font-size: 0.88rem; font-weight: 700; letter-spacing: 0.3px; }
+    .trust-strip span { color: #2dd4bf; }
+
+    .container { max-width: 1020px; margin: 0 auto; padding: 50px 20px; }
+    .section-title { text-align: center; font-size: 1.7rem; font-weight: 800; margin-bottom: 8px; color: #0f172a; }
+    .section-subtitle { text-align: center; color: #64748b; margin-bottom: 34px; font-size: 0.96rem; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+    .card { background: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); display: flex; flex-direction: column; }
+    .card img { width: 100%; height: 195px; object-fit: cover; display: block; background-color: #1e293b; color: #ffffff; font-size: 0.85rem; text-align: center; }
+    .card-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+    .card-body h3 { font-size: 1.18rem; margin-bottom: 8px; color: #0f172a; font-weight: 800; }
+    .card-body p { color: #475569; font-size: 0.94rem; margin-bottom: 16px; }
+    .card-link { margin-top: auto; color: #0d9488; font-weight: 800; font-size: 0.9rem; }
+
+    .checklist-box { background: #ffffff; padding: 28px 24px; border-radius: 12px; border: 1px solid #e2e8f0; margin-top: 26px; }
+    .checklist-box h3 { font-size: 1.22rem; margin-bottom: 18px; color: #0f172a; text-align: center; font-weight: 800; }
+    .pill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .pill { background-color: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 14px; border-radius: 8px; font-size: 0.92rem; font-weight: 600; color: #1e293b; }
+    .pill span { color: #0d9488; font-weight: 900; margin-right: 6px; }
+
+    .about-box { background-color: #ffffff; border-left: 5px solid #0d9488; padding: 26px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .about-box h3 { margin-bottom: 10px; font-size: 1.25rem; color: #0f172a; }
+    .about-box p { color: #475569; font-size: 0.96rem; }
+
+    .contact-card { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 42px 24px; border-radius: 14px; text-align: center; }
+    .contact-card h2 { font-size: 1.7rem; margin-bottom: 10px; font-weight: 800; }
+    .contact-card p { color: #cbd5e1; margin: 0 auto 24px auto; max-width: 580px; }
+    .contact-details { margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 0.94rem; color: #94a3b8; }
+    .contact-details a { color: #2dd4bf; font-weight: 700; }
+
+    footer { text-align: center; padding: 24px 20px; font-size: 0.85rem; color: #64748b; border-top: 1px solid #e2e8f0; background-color: #ffffff; }
+    footer span { font-weight: 800; color: #0f172a; }
+  </style>
+</head>
+<body>
+
+  <div class="top-strip">
+    OPEN 24 HOURS &bull; ELECTRICAL &amp; PLUMBING SOLUTIONS
+  </div>
+
+  <header>
+    <div class="logo">EL SHADDAI <span>SOLUTIONS</span></div>
+    <a href="https://wa.me/27740713536?text=Hi%2C%20I%27d%20like%20an%20electrician%20to%20call%20me" class="nav-btn">Get a Quote</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="badge">Electrician &bull; Open 24 Hours</div>
+    <h1>Electrical Installations &amp; Repairs You Can Count On</h1>
+    <p>Socket and switch installation, relocation and repairs, plus light fixtures and outdoor lighting. Message us on WhatsApp with your job and we'll get back to you with a quote.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/27740713536?text=Hi%2C%20I%27d%20like%20an%20electrician%20to%20call%20me" class="cta-button">Chat on WhatsApp</a>
+      <a href="tel:+27740713536" class="secondary-button">Call 074 071 3536</a>
+    </div>
+  </section>
+
+  <div class="trust-strip">
+    <span>SOCKETS &amp; SWITCHES</span> &bull; <span>LIGHT FIXTURES</span> &bull; <span>OUTDOOR LIGHTING</span> &bull; <span>REPAIRS</span>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="container">
+    <h2 class="section-title">Our Work</h2>
+    <p class="section-subtitle">Neat installations and fast repairs for homes and businesses</p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="images/db-board.jpg" alt="Electrical distribution board wiring">
+        <div class="card-body">
+          <h3>Sockets &amp; Switches</h3>
+          <p>Installation, relocation and repair of sockets and switches, done neatly and safely.</p>
+          <a href="https://wa.me/27740713536?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20sockets%20or%20switches" class="card-link">Request a quote &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/ceiling-wiring.jpg" alt="Ceiling wiring and installation work">
+        <div class="card-body">
+          <h3>Wiring &amp; Installations</h3>
+          <p>Electrical installation work for new rooms, renovations and fixture upgrades.</p>
+          <a href="https://wa.me/27740713536?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20wiring%20or%20an%20installation" class="card-link">Request a quote &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/light-fixtures.jpg" alt="Light fixture installation">
+        <div class="card-body">
+          <h3>Lighting &amp; Fixtures</h3>
+          <p>Indoor light fixture installation, outdoor lighting and general fixture installation.</p>
+          <a href="https://wa.me/27740713536?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20lighting%20or%20fixtures" class="card-link">Request a quote &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="checklist-box">
+      <h3>What We Handle</h3>
+      <div class="pill-grid">
+        <div class="pill"><span>&#10003;</span> Socket &amp; Switch Installation</div>
+        <div class="pill"><span>&#10003;</span> Socket &amp; Switch Relocation</div>
+        <div class="pill"><span>&#10003;</span> Socket &amp; Switch Repair</div>
+        <div class="pill"><span>&#10003;</span> Light Fixture Installation</div>
+        <div class="pill"><span>&#10003;</span> Outdoor Lighting</div>
+        <div class="pill"><span>&#10003;</span> Electrical Fixture Installation</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="container" style="padding-top: 0;">
+    <div class="about-box">
+      <h3>Why Choose El Shaddai?</h3>
+      <p>We're available 24 hours, so you can reach us when a problem happens. Clear quotes, neat workmanship and honest answers on every job.</p>
+      <!-- Add solar, plumbing, or Certificate of Compliance (COC) details here only once the owner confirms them -->
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="container" style="padding-top: 0;">
+    <div class="contact-card">
+      <h2>Need an Electrician Today?</h2>
+      <p>Send us your location and what needs doing on WhatsApp, or give us a call.</p>
+      <a href="https://wa.me/27740713536?text=Hi%2C%20I%27d%20like%20an%20electrician%20to%20call%20me" class="cta-button">Message on WhatsApp</a>
+      <div class="contact-details">
+        <p><strong>Phone:</strong> <a href="tel:+27740713536">074 071 3536</a></p>
+        <p><strong>Hours:</strong> Open 24 hours</p>
+        <p><strong>Area:</strong> [CONFIRM SERVICE AREA]</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 El Shaddai Electrical &amp; Plumbing Solutions. All Rights Reserved.</p>
+    <p style="margin-top: 6px;">Web Design &amp; Speed Optimization by <span>TWNTYATE</span></p>
+  </footer>
+
+</body>
+</html>
